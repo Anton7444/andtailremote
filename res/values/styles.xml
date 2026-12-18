@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="T" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF0F3F8</item>
+        <item name="android:statusBarColor">#FFF0F3F8</item>
+        <item name="android:navigationBarColor">#FFF0F3F8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="D" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0F1115</item>
+        <item name="android:statusBarColor">#FF0F1115</item>
+        <item name="android:navigationBarColor">#FF0F1115</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <color name="icbg">#FF2F6BFF</color>
+</resources>
